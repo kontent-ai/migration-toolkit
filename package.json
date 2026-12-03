@@ -51,7 +51,7 @@
 	],
 	"license": "MIT",
 	"dependencies": {
-		"@kontent-ai/management-sdk": "8.5.7",
+		"@kontent-ai/management-sdk": "8.5.8",
 		"browser-or-node": "3.0.0",
 		"buffer": "6.0.3",
 		"bytes": "3.1.2",
